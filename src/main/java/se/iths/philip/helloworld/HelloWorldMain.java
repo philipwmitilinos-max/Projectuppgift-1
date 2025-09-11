@@ -11,12 +11,4 @@ public class HelloWorldMain {
             System.out.println(str);
         }
     }
-
-    /*static String[] printHelloWorld() {
-        String[] message = {"Hello", "World", "!"};
-        for (String s : message) {
-            System.out.println(s);
-        }
-        return message;
-    }*/
 }
